@@ -253,6 +253,3 @@ with tab_econ:
 
 with tab_data:
     st.dataframe(filtered.head(200), use_container_width=True)
-
-
-y.get('q1_delivered_orders_16w', 0)):,}", "16w total")
