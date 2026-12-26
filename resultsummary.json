@@ -1,0 +1,23 @@
+{
+  "q1_delivered_orders_16w": 0,
+  "q3_night_share_pct": 0.0,
+  "q10_duplicate_rows_removed": 0,
+  "q11_raw_utc_rows": 0,
+  "night_orders_post_launch": 29343,
+  "night_cm_per_order": -21.52,
+  "day_cm_per_order": 97.17,
+  "night_store_nights": 896,
+  "night_store_cost_per_night": 2300,
+  "city_night_cm_per_order": {
+    "Bengaluru": -1.77,
+    "Mumbai": -9.41,
+    "Gurugram": -50.65,
+    "Hyderabad": -52.14
+  },
+  "experiment_lift_pct": 14.85,
+  "experiment_p_value": 1.66e-10,
+  "night_refund_rate_pct": 3.71,
+  "day_refund_rate_pct": 1.66,
+  "night_on_time_pct": 80.31,
+  "note": "Placeholder seeded from CFO_MEMO.pdf until run_analysis.py is run on raw data"
+}

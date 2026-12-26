@@ -1,0 +1,6 @@
+order_id,order_ts_ist,hour_ist,daypart,city_clean,gmv,refund_amount
+ORD-1001,2026-09-29 01:15:00,1,Night,Bengaluru,540,0
+ORD-1002,2026-09-29 02:05:00,2,Night,Mumbai,480,0
+ORD-1003,2026-09-29 03:20:00,3,Night,Hyderabad,620,25
+ORD-1004,2026-09-29 12:30:00,12,Day,Gurugram,710,0
+ORD-1005,2026-09-29 19:45:00,19,Day,Bengaluru,850,0S
